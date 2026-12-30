@@ -1,0 +1,169 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>《池田先生唇舌図》（京都大學富士川文庫 RB00000959，寫本） / Ikeda Sensei shinzetsuzu — An Illustrated Japanese Manuscript of Lips and Tongues</title>
+        <editor>Chu, Chen-Yu</editor>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Chu, Chen-Yu</publisher>
+        <date>2026-12-30</date>
+        <availability>
+          <p>CC BY 4.0 for editorial contributions only.</p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <p>『池田先生唇舌図』（京都大学附属図書館所蔵）を翻刻・編集。 https://rmda.kulib.kyoto-u.ac.jp/item/rb00000959 折本，館目未記撰者與抄年</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <ab>
+        <pb n="001" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000959/canvas/p1"/>
+        <pb n="002" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000959/canvas/p2"/>
+        <lb n="002R01"/>
+        <seg type="column" xml:id="u002R01">池田先生唇舌圖</seg>
+        <pb n="003" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000959/canvas/p3"/>
+        <lb n="003L01"/>
+        <seg type="column" xml:id="u003L01">池田先生唇舌圖</seg>
+        <pb n="004" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000959/canvas/p4"/>
+        <lb n="004L01"/>
+        <seg type="column" xml:id="u004L01">〖唇〗舌形</seg>
+        <lb n="004L02"/>
+        <seg type="column" xml:id="u004L02">〖池〗田家極〖秘〗〖也〗</seg>
+        <pb n="005" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000959/canvas/p5"/>
+        <pb n="006" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000959/canvas/p6"/>
+        <lb n="006L01"/>
+        <seg type="column" xml:id="u006L01">〔常候〕</seg>
+        <lb n="006L02"/>
+        <seg type="column" xml:id="u006L02">〔滋潤〕</seg>
+        <lb n="006L03"/>
+        <seg type="column" xml:id="u006L03">〔紅潤〕</seg>
+        <pb n="007" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000959/canvas/p7"/>
+        <lb n="007R01"/>
+        <seg type="column" xml:id="u007R01">〔淡紅〕</seg>
+        <lb n="007R02"/>
+        <seg type="column" xml:id="u007R02">〔赤如火〕</seg>
+        <lb n="007R03"/>
+        <seg type="column" xml:id="u007R03">〔鎖口〕</seg>
+        <lb n="007R04"/>
+        <seg type="column" xml:id="u007R04">〔水光〕</seg>
+        <lb n="007L01"/>
+        <seg type="column" xml:id="u007L01">〔〖燥〗裂〕</seg>
+        <lb n="007L02"/>
+        <seg type="column" xml:id="u007L02">〔純紫〕</seg>
+        <lb n="007L03"/>
+        <seg type="column" xml:id="u007L03">〔崩裂腫大〕</seg>
+        <lb n="007L04"/>
+        <seg type="column" xml:id="u007L04">〔唇如嘴〕</seg>
+        <pb n="008" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000959/canvas/p8"/>
+        <lb n="008R01"/>
+        <seg type="column" xml:id="u008R01">〔濺黒血〕</seg>
+        <lb n="008R02"/>
+        <seg type="column" xml:id="u008R02">〔出瘡如椎〖粟〗〕</seg>
+        <lb n="008R03"/>
+        <seg type="column" xml:id="u008R03">〔板実〕</seg>
+        <lb n="008R04"/>
+        <seg type="column" xml:id="u008R04">〔黄硬〕</seg>
+        <lb n="008L01"/>
+        <seg type="column" xml:id="u008L01">〔虚寒水色〕</seg>
+        <lb n="008L02"/>
+        <seg type="column" xml:id="u008L02">〔黄熟〕</seg>
+        <lb n="008L03"/>
+        <seg type="column" xml:id="u008L03">〔格離〕</seg>
+        <lb n="008L04"/>
+        <seg type="column" xml:id="u008L04">〔乾渋〕</seg>
+        <pb n="009" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000959/canvas/p9"/>
+        <lb n="009L01"/>
+        <seg type="column" xml:id="u009L01">〔常候〕</seg>
+        <lb n="009L02"/>
+        <seg type="column" xml:id="u009L02">〔乾燥〕</seg>
+        <pb n="010" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000959/canvas/p10"/>
+        <lb n="010R01"/>
+        <seg type="column" xml:id="u010R01">〔紅赤〕</seg>
+        <lb n="010R02"/>
+        <seg type="column" xml:id="u010R02">〔青白〕</seg>
+        <lb n="010R03"/>
+        <seg type="column" xml:id="u010R03">〔灰紫〕</seg>
+        <lb n="010R04"/>
+        <seg type="column" xml:id="u010R04">〔紫赤〕</seg>
+        <lb n="010R05"/>
+        <seg type="column" xml:id="u010R05">〔白胎通明〕</seg>
+        <lb n="010L01"/>
+        <seg type="column" xml:id="u010L01">〔芒刺〕</seg>
+        <lb n="010L02"/>
+        <seg type="column" xml:id="u010L02">〔舌〖炕〗〕</seg>
+        <lb n="010L03"/>
+        <seg type="column" xml:id="u010L03">〔燥裂〕</seg>
+        <lb n="010L04"/>
+        <seg type="column" xml:id="u010L04">〔乾紅〕</seg>
+        <lb n="010L05"/>
+        <seg type="column" xml:id="u010L05">〔焦紫〕</seg>
+        <pb n="011" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000959/canvas/p11"/>
+        <lb n="011R01"/>
+        <seg type="column" xml:id="u011R01">〔白胎乾燥〕</seg>
+        <lb n="011R02"/>
+        <seg type="column" xml:id="u011R02">〔两白胎〕</seg>
+        <lb n="011R03"/>
+        <seg type="column" xml:id="u011R03">〔黄黒胎〕</seg>
+        <lb n="011R04"/>
+        <seg type="column" xml:id="u011R04">〔黄胎〕</seg>
+        <lb n="011R05"/>
+        <seg type="column" xml:id="u011R05">〔灰紫黒〕</seg>
+        <lb n="011L01"/>
+        <seg type="column" xml:id="u011L01">〔黄老〕</seg>
+        <lb n="011L02"/>
+        <seg type="column" xml:id="u011L02">〔三積胎〕</seg>
+        <lb n="011L03"/>
+        <seg type="column" xml:id="u011L03">〔舌上黒痘〕</seg>
+        <lb n="011L04"/>
+        <seg type="column" xml:id="u011L04">〔班点舌〕</seg>
+        <lb n="011L05"/>
+        <seg type="column" xml:id="u011L05">〔两黄舌根灰黒〕</seg>
+        <pb n="012" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000959/canvas/p12"/>
+        <lb n="012R01"/>
+        <seg type="column" xml:id="u012R01">〔潔清〕</seg>
+        <lb n="012R02"/>
+        <seg type="column" xml:id="u012R02">〔淡紫〕</seg>
+        <lb n="012R03"/>
+        <seg type="column" xml:id="u012R03">〔中央微灰色〕</seg>
+        <lb n="012R04"/>
+        <seg type="column" xml:id="u012R04">〔〖淡〗〖白〗〕</seg>
+        <lb n="012R05"/>
+        <seg type="column" xml:id="u012R05">〔淡白點〕</seg>
+        <lb n="012L01"/>
+        <seg type="column" xml:id="u012L01">〔淡白虚冷〕</seg>
+        <lb n="012L02"/>
+        <seg type="column" xml:id="u012L02">〔〖痩〗薄〕</seg>
+        <lb n="012L03"/>
+        <seg type="column" xml:id="u012L03">〔舌心微黒〕</seg>
+        <lb n="012L04"/>
+        <seg type="column" xml:id="u012L04">〔灰黒〕</seg>
+        <lb n="012L05"/>
+        <seg type="column" xml:id="u012L05">〔青藍色〕</seg>
+        <pb n="013" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000959/canvas/p13"/>
+        <lb n="013R01"/>
+        <seg type="column" xml:id="u013R01">〔〖蜂〗窠〕</seg>
+        <lb n="013R02"/>
+        <seg type="column" xml:id="u013R02">〔巻縮〕</seg>
+        <lb n="013R03"/>
+        <seg type="column" xml:id="u013R03">〔温潤〕</seg>
+        <lb n="013R04"/>
+        <seg type="column" xml:id="u013R04">〔失榮〕</seg>
+        <lb n="013R05"/>
+        <seg type="column" xml:id="u013R05">〔短縮〕</seg>
+        <lb n="013L01"/>
+        <seg type="column" xml:id="u013L01">〔腐熟〕</seg>
+        <lb n="013L02"/>
+        <seg type="column" xml:id="u013L02">〔乾渋〖褐〗〕</seg>
+        <lb n="013L03"/>
+        <seg type="column" xml:id="u013L03">〔白純〕</seg>
+        <lb n="013L04"/>
+        <seg type="column" xml:id="u013L04">〔三〖圍〗赤紫黒〕</seg>
+        <pb n="014" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000959/canvas/p14"/>
+        <pb n="015" facs="https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00000959/canvas/p15"/>
+      </ab>
+    </body>
+  </text>
+</TEI>
