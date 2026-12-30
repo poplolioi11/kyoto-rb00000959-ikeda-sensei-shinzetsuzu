@@ -1,6 +1,10 @@
 # 池田先生唇舌図　／　Ikeda Sensei shinzetsuzu
 
-[直接讀全文 PDF](reading.pdf)　·　[純文字 TXT](reading.txt)　·　[逐欄引用](columns.txt)　·　[對照原件](https://rmda.kulib.kyoto-u.ac.jp/item/rb00000959)
+[直接讀全文 PDF](reading-title.pdf)　·　[純文字 TXT](reading.txt)　·　[逐欄引用](columns.txt)　·　[對照原件](https://rmda.kulib.kyoto-u.ac.jp/item/rb00000959)
+
+**閱讀稿勘誤**　[封存版 0.2.0](https://doi.org/10.5281/zenodo.25777953) 的 PDF 檔案屬性誤植他書名稱。上方閱讀連結已更正檔案標題，17 頁版面、錄文、校記與定位碼不變。原 ZIP、版本標籤及 SHA256SUMS 均保留，校驗表適用於原發行包。
+
+**PDF title correction**　The reading link above fixes the embedded document title. The text and all 17 pages are unchanged. The checksums apply to the archived release.
 
 《池田先生唇舌図》是京都大學附屬圖書館富士川文庫所藏的彩繪折本。第六至十三幅以唇與舌的色澤、形態分圖並列，錄文依圖題逐區編號，保留題簽及卷首殘字。館目未列撰者與抄年。顏色、圖像位置與無題輪廓須參看原圖。本冊 15 幅均有定位，提供閱讀稿、逐欄錄文、TEI 和校記。經兩份獨立 AI 讀稿與原圖比對，疑處仍保留標記，尚未經真人校訂。僅供歷史研究。
 
